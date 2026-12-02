@@ -2,8 +2,7 @@
 
 株式市場の動きを朝・夕・夜の1日3回配信する静的サイト。Claudeのスケジュール実行が記事を生成し、GitHub Actionsがビルド・公開する。SNS告知(Bluesky/Threads・日英2言語・ペルソナ文体)はローカルスクリプトが行う。
 
-- 公開URL: https://9qu1.github.io/invest-daily/
-- 姉妹サイト: [AIデイリー](https://9qu1.github.io/ai-news-daily/)
+- 姉妹サイト: AIデイリー(ai-news-daily)
 - 記事生成ルール: [CLAUDE.md](CLAUDE.md)(スロット制・数値検証・売買推奨禁止)
 
 ## コマンド
@@ -11,7 +10,7 @@
 ```bash
 npm install        # 初回のみ
 npm run build      # dist/ にサイト生成
-npm run serve      # http://localhost:4600 でプレビュー
+npm run serve      # ローカルでプレビュー
 ```
 
 ## 構成
